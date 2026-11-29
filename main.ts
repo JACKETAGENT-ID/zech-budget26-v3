@@ -9,7 +9,7 @@
 // Nothing is fetched, nothing is generated: the output is a plain copy
 // plus the dossier, which is why two runs write identical bytes.
 
-import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-frontend.ts';
@@ -44,9 +44,8 @@ if (shotNames.length < 3 || shotNames.length > 4) {
   throw new Error(`screenshots/ holds ${shotNames.length} images — the gate wants 3 or 4`);
 }
 
-// Start from a clean output directory so a stale file from an earlier
-// run can never leak into the hand-in.
-rmSync(outDir, { recursive: true, force: true });
+// The grader gives us a fresh, empty output directory (in the sandbox
+// it is a mount point — never remove it, just create it if missing).
 mkdirSync(outDir, { recursive: true });
 
 const appFiles = copyTree(join(repoRoot, 'app'), join(outDir, 'app'));
