@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>50/30/20 Budget Coach — The Alvarez Household</title>
+<meta name="description" content="A working household budget coach: live 50/30/20 sliders, a what-if simulator, a paycheck splitter, a subscription audit, a net-worth tracker and coach tips that react to your real numbers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d97706'/%3E%3Ctext x='16' y='23' font-size='20' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">$</span><span><strong>Budget Coach</strong><em>50 · 30 · 20 for the Alvarez household</em></span></a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="home">Coach home</a>
+    <a href="#/sliders" data-nav="sliders">Rule sliders</a>
+    <a href="#/simulator" data-nav="simulator">What-if simulator</a>
+    <a href="#/paycheck" data-nav="paycheck">Paycheck splitter</a>
+    <a href="#/subscriptions" data-nav="subscriptions">Subscription audit</a>
+    <a href="#/networth" data-nav="networth">Net worth</a>
+    <a href="#/tips" data-nav="tips">Coach tips</a>
+  </nav>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="foot">
+  <p><strong>50/30/20 Budget Coach</strong> — every figure on this site is computed live from the Alvarez household's own numbers. Change any income, slider or subscription and the whole site re-computes. No account, no uploads, nothing leaves your browser.</p>
+  <p>Rule of thumb: 50% needs, 30% wants, 20% savings &amp; debt payoff. The coach flags any bucket that drifts more than 5 points off its target.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
